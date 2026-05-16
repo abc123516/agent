@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>硅谷小智 - 北京协和医院智能客服</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- 侧边栏 -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-icon">🏥</span>
+          <div>
+            <h1>硅谷小智</h1>
+            <p>北京协和医院</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-new-chat" id="btnNewChat">
+        <span>+</span> 新对话
+      </button>
+
+      <div class="sidebar-info">
+        <div class="info-block">
+          <h3>我能帮你做什么</h3>
+          <ul>
+            <li>💊 医疗健康咨询</li>
+            <li>🏥 AI分导诊推荐科室</li>
+            <li>📅 查询挂号号源</li>
+            <li>✅ 预约挂号</li>
+            <li>❌ 取消预约</li>
+            <li>🪧 签到取号</li>
+            <li>🔢 查询排队进度</li>
+            <li>📋 查询我的排队号</li>
+            <li>🔄 过号重排</li>
+          </ul>
+        </div>
+        <div class="info-block">
+          <h3>排队须知</h3>
+          <ul>
+            <li>预约后需到院签到</li>
+            <li>签到后获取排队号</li>
+            <li>留意叫号，过号重排</li>
+          </ul>
+        </div>
+        <div class="info-block">
+          <h3>预约须知</h3>
+          <p>预约挂号需要提供：</p>
+          <ul>
+            <li>姓名（必填）</li>
+            <li>身份证号（必填）</li>
+            <li>预约科室（必填）</li>
+            <li>预约日期（必填）</li>
+            <li>上午/下午（必填）</li>
+            <li>医生名称（可选）</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <span class="session-badge">会话ID: <strong id="sessionId">--</strong></span>
+      </div>
+    </aside>
+
+    <!-- 主聊天区域 -->
+    <main class="chat-main">
+      <header class="chat-header">
+        <h2>💬 在线咨询</h2>
+        <div class="chat-header-actions">
+          <button class="btn-export" id="btnExport" title="导出会话记录">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            导出记录
+          </button>
+          <span class="status-indicator online">AI 在线</span>
+        </div>
+      </header>
+
+      <div class="messages-container" id="messagesContainer">
+        <div class="welcome-message" id="welcomeMessage">
+          <div class="welcome-icon">🤖</div>
+          <h3>您好，我是硅谷小智</h3>
+          <p>北京协和医院智能客服，很高兴为您服务！</p>
+          <p>请告诉我您的需求，我会尽力帮助您。</p>
+        </div>
+      </div>
+
+      <div class="input-area">
+        <div class="input-wrapper">
+          <textarea
+            id="messageInput"
+            placeholder="输入您的问题... (Enter 发送, Shift+Enter 换行)"
+            rows="1"
+          ></textarea>
+          <button class="btn-send" id="btnSend" title="发送消息">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13"/>
+              <path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+            </svg>
+          </button>
+        </div>
+        <p class="input-hint">Enter 发送 / Shift+Enter 换行</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

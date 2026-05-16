@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.tuan.javaailangchain4j.mapper.DoctorScheduleMapper">
+
+    <resultMap id="BaseResultMap" type="com.tuan.javaailangchain4j.pojo.DoctorSchedule">
+            <id property="id" column="id" />
+            <result property="department" column="department" />
+            <result property="doctorName" column="doctor_name" />
+            <result property="date" column="date" />
+            <result property="time" column="time" />
+            <result property="maxCapacity" column="max_capacity" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,department,doctor_name,date,time,max_capacity
+    </sql>
+</mapper>
